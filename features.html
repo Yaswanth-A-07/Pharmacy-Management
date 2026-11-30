@@ -56,8 +56,6 @@ select,input[type="file"]{width:100%;padding:12px;border:1px solid #d9e5df;borde
 .submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;cursor:pointer}
 footer{text-align:center;padding:30px;color:#5b6b73}
 
-/* ===== NEW STYLES ===== */
-
 /* Search box */
 .search-box{max-width:500px;margin:0 auto 30px}
 .search-box input{width:100%;padding:12px 18px;border:1px solid #d9e5df;border-radius:25px;font-size:15px}
@@ -82,9 +80,9 @@ header{flex-direction:column;gap:8px;padding:16px}
 <body>
 
 <header>
-<a href="home.html" class="logo"><span>+</span> PharmaFlow</a>
+<a href="index.html" class="logo"><span>+</span> PharmaFlow</a>
 <nav>
-<a href="home.html">Home</a>
+<a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="features.html" class="active">Features</a>
 <a href="contact.html">Contact</a>
@@ -103,7 +101,6 @@ header{flex-direction:column;gap:8px;padding:16px}
 <p>Everything you need to keep your pharmacy organized, efficient and easy to manage.</p>
 </div>
 
-<!-- NEW: Search box -->
 <div class="search-box">
 <input type="text" id="searchInput" placeholder="Search a feature, e.g. stock" onkeyup="searchFeatures()">
 </div>
@@ -122,7 +119,6 @@ header{flex-direction:column;gap:8px;padding:16px}
 <p class="no-result" id="noResult">No feature found. Try another word.</p>
 </section>
 
-<!-- NEW: Benefits -->
 <section class="features alt">
 <div class="section-heading">
 <h2>What Makes It Useful</h2>
@@ -135,7 +131,6 @@ header{flex-direction:column;gap:8px;padding:16px}
 </div>
 </section>
 
-<!-- NEW: Stock status guide -->
 <section class="features">
 <div class="section-heading">
 <h2>Stock Status Guide</h2>
@@ -151,11 +146,10 @@ header{flex-direction:column;gap:8px;padding:16px}
 </div>
 </section>
 
-<!-- NEW: Call to action -->
 <section class="features alt cta">
 <h2>Want to see it in action?</h2>
 <p>Try the stock check and report upload on the home page.</p>
-<a href="home.html#availability" class="btn">Go to home page</a>
+<a href="index.html#availability" class="btn">Go to home page</a>
 </section>
 
 <footer>© 2026 PharmaFlow — Pharmacy Management System</footer>
@@ -176,7 +170,6 @@ function searchFeatures(){
     }
   });
 
-  // show the message only when nothing matches
   document.getElementById("noResult").style.display = (found === 0) ? "block" : "none";
 }
 </script>
