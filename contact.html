@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PharmaFlow | Contact</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f6fbf9;color:#0f2a2a;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 36px;background:#fff;position:sticky;top:0;z-index:5}
+.logo{font-size:22px;font-weight:bold;color:#022c2e;text-decoration:none}
+.logo span{background:#047857;color:#fff;padding:8px 14px;border-radius:50%}
+nav a{text-decoration:none;color:#5b6b73;padding:10px}
+nav a:hover{color:#047857}
+nav a.active{color:#047857;font-weight:bold}
+.hero{background:#022c2e;color:#fff;padding:70px 36px}
+.hero small{color:yellow}
+.hero h1{font-size:45px;margin:15px 0}
+.hero p{font-size:18px;max-width:750px}
+.section-heading{text-align:center;margin-bottom:40px}
+.section-heading h2{font-size:35px;color:#020e2e}
+.section-heading p{color:#5b6b73}
+.features{padding:70px 36px}
+.features.alt{background:#edf7f2}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.feature-card{background:#fff;padding:25px;border:1px solid #e3ece8;border-radius:20px}
+.feature-card h3{color:#047857;margin-bottom:10px}
+.feature-card p{color:#5b6b73}
+.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e3ece8}
+.ok{color:#047857;font-weight:bold}
+.low{color:#b45309;font-weight:bold}
+.out,.bad{color:#b91c1c;font-weight:bold}
+label{display:block;margin:15px 0 6px;font-weight:bold}
+select,input[type="file"]{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;background:#fff}
+.btn{display:inline-block;margin-top:25px;padding:12px 26px;background:#047857;color:#fff;text-decoration:none;border-radius:25px;border:2px solid #047857;cursor:pointer;font-size:16px}
+.about{padding:70px 36px;background:#fff}
+.about-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-text h3{color:#022c2e;margin-bottom:10px}
+.about-text p{color:#5b6b73;margin-bottom:12px}
+.about-cards{display:grid;grid-template-columns:1fr;gap:16px}
+.about-cards .feature-card{background:#f6fbf9}
+.contact-section{padding:70px 36px;background:#edf7f2}
+.contact-container{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info h2,.contact-form h2{color:#022c2e;margin-bottom:15px}
+.info-card{display:flex;gap:15px;background:#fff;padding:20px;border-radius:15px;margin-bottom:15px}
+.info-card a{color:#5b6b73}
+.contact-form{background:#fff;padding:30px;border-radius:20px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;margin:0 0 8px;font-weight:bold}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;font-family:inherit}
+.check-btn{margin-top:8px;padding:6px 14px;border:1px solid #047857;background:#fff;color:#047857;border-radius:15px;cursor:pointer}
+.msg{font-size:14px;margin-top:6px}
+.submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#5b6b73}
+@media(max-width:800px){
+header{flex-direction:column;gap:8px;padding:16px}
+.hero h1{font-size:32px}
+.feature-grid,.two-grid,.about-container,.contact-container{grid-template-columns:1fr}
+.about,.features,.contact-section,.hero{padding-left:20px;padding-right:20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="home.html" class="logo"><span>+</span> PharmaFlow</a>
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="features.html">Features</a>
+<a href="contact.html" class="active">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<small>CONTACT</small>
+<h1>We'd love to hear from you</h1>
+<p>Questions, feedback or suggestions? Reach out to the PharmaFlow team.</p>
+</section>
+
+<section class="contact-section" id="contact">
+<div class="section-heading">
+<h2>Contact Us</h2>
+<p>Have a question? Contact our PharmaFlow team.</p>
+</div>
+<div class="contact-container">
+<div class="contact-info">
+<h2>Get in touch</h2>
+<p>We welcome your questions, feedback and suggestions. Send us a message using the form.</p><br>
+<div class="info-card"><div><h3>Email Address</h3><a href="mailto:your-pharmaflow@gmail.com">your-pharmaflow@gmail.com</a></div></div>
+<div class="info-card"><div><h3>Phone Number</h3><a href="tel:+919966565656">+91 99665 65656</a></div></div>
+<div class="info-card"><div><h3>Working Hours</h3><p>Monday – Saturday</p><p>9:00 AM – 6:00 PM</p></div></div>
+</div>
+
+<div class="contact-form">
+<h2>Send a Message</h2>
+<p>Fill out the form below.</p><br>
+<form id="contactForm">
+<div class="form-group">
+<label for="name">Full Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+</div>
+<div class="form-group">
+<label for="email">Email Address</label>
+<input type="email" id="email" placeholder="Enter your email" required>
+<button type="button" class="check-btn" onclick="validationEmail()">Check</button>
+<p class="msg" id="emailResult"></p>
+</div>
+<div class="form-group">
+<label for="mobile">Mobile Number</label>
+<input type="text" id="mobile" placeholder="Enter your mobile number" required>
+<button type="button" class="check-btn" onclick="validationMobile()">Check</button>
+<p class="msg" id="mobileResult"></p>
+</div>
+<div class="form-group">
+<label for="subject">Subject</label>
+<select id="subject" required>
+<option value="">Choose a subject</option>
+<option>General Inquiry</option>
+<option>Features</option>
+<option>Technical Support</option>
+<option>Feedback</option>
+<option>Other</option>
+</select>
+</div>
+<div class="form-group">
+<label for="message">Your Message</label>
+<textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+</div>
+<button type="submit" class="submit-btn">Send Message</button>
+</form>
+<p class="msg ok" id="formResult"></p>
+</div>
+</div>
+</section>
+
+<footer>© 2026 PharmaFlow — Pharmacy Management System</footer>
+
+<script>
+function show(id, text, good) {
+  var el = document.getElementById(id);
+  el.textContent = text;
+  el.className = "msg " + (good ? "ok" : "bad");
+}
+function validationMobile() {
+  var v = document.getElementById("mobile").value;
+  if (v === "") show("mobileResult", "Please enter the mobile number", false);
+  else if (/^[6-9][0-9]{9}$/.test(v)) show("mobileResult", "Valid mobile number", true);
+  else show("mobileResult", "Invalid mobile number", false);
+}
+function validationEmail() {
+  var v = document.getElementById("email").value;
+  if (v === "") show("emailResult", "Please enter the email ID", false);
+  else if (/^[a-zA-Z0-9._]+@(gmail|yahoo)\.(com|in)$/.test(v)) show("emailResult", "Valid email ID", true);
+  else show("emailResult", "Invalid email ID (use gmail or yahoo)", false);
+}
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  document.getElementById("formResult").textContent = "Thank you! Your message has been sent.";
+  this.reset();
+});
+</script>
+</body>
+</html>

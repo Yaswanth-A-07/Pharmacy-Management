@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PharmaFlow | Features</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f6fbf9;color:#0f2a2a;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 36px;background:#fff;position:sticky;top:0;z-index:5}
+.logo{font-size:22px;font-weight:bold;color:#022c2e;text-decoration:none}
+.logo span{background:#047857;color:#fff;padding:8px 14px;border-radius:50%}
+nav a{text-decoration:none;color:#5b6b73;padding:10px}
+nav a:hover{color:#047857}
+nav a.active{color:#047857;font-weight:bold}
+.hero{background:#022c2e;color:#fff;padding:70px 36px}
+.hero small{color:yellow}
+.hero h1{font-size:45px;margin:15px 0}
+.hero p{font-size:18px;max-width:750px}
+.section-heading{text-align:center;margin-bottom:40px}
+.section-heading h2{font-size:35px;color:#020e2e}
+.section-heading p{color:#5b6b73}
+.features{padding:70px 36px}
+.features.alt{background:#edf7f2}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.feature-card{background:#fff;padding:25px;border:1px solid #e3ece8;border-radius:20px}
+.feature-card h3{color:#047857;margin-bottom:10px}
+.feature-card p{color:#5b6b73}
+.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e3ece8}
+.ok{color:#047857;font-weight:bold}
+.low{color:#b45309;font-weight:bold}
+.out,.bad{color:#b91c1c;font-weight:bold}
+label{display:block;margin:15px 0 6px;font-weight:bold}
+select,input[type="file"]{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;background:#fff}
+.btn{display:inline-block;margin-top:25px;padding:12px 26px;background:#047857;color:#fff;text-decoration:none;border-radius:25px;border:2px solid #047857;cursor:pointer;font-size:16px}
+.about{padding:70px 36px;background:#fff}
+.about-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-text h3{color:#022c2e;margin-bottom:10px}
+.about-text p{color:#5b6b73;margin-bottom:12px}
+.about-cards{display:grid;grid-template-columns:1fr;gap:16px}
+.about-cards .feature-card{background:#f6fbf9}
+.contact-section{padding:70px 36px;background:#edf7f2}
+.contact-container{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info h2,.contact-form h2{color:#022c2e;margin-bottom:15px}
+.info-card{display:flex;gap:15px;background:#fff;padding:20px;border-radius:15px;margin-bottom:15px}
+.info-card a{color:#5b6b73}
+.contact-form{background:#fff;padding:30px;border-radius:20px}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;margin:0 0 8px;font-weight:bold}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;font-family:inherit}
+.check-btn{margin-top:8px;padding:6px 14px;border:1px solid #047857;background:#fff;color:#047857;border-radius:15px;cursor:pointer}
+.msg{font-size:14px;margin-top:6px}
+.submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#5b6b73}
+@media(max-width:800px){
+header{flex-direction:column;gap:8px;padding:16px}
+.hero h1{font-size:32px}
+.feature-grid,.two-grid,.about-container,.contact-container{grid-template-columns:1fr}
+.about,.features,.contact-section,.hero{padding-left:20px;padding-right:20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="home.html" class="logo"><span>+</span> PharmaFlow</a>
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="features.html" class="active">Features</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<small>PHARMAFLOW</small>
+<h1>Smart solutions for modern pharmacies</h1>
+<p>Manage medicines, track inventory, process sales, organize supplier records and simplify everyday pharmacy operations with PharmaFlow.</p>
+</section>
+
+<section class="features" id="features">
+<div class="section-heading">
+<h2>Our Features</h2>
+<p>Everything you need to keep your pharmacy organized, efficient and easy to manage.</p>
+</div>
+<div class="feature-grid">
+<div class="feature-card"><h3>Medicine Management</h3><p>Add, update and search medicines with their details.</p></div>
+<div class="feature-card"><h3>Inventory Management</h3><p>Monitor available medicine stock.</p></div>
+<div class="feature-card"><h3>Expiry Tracking</h3><p>Track medicine expiry dates.</p></div>
+<div class="feature-card"><h3>Sales and Billing</h3><p>Record sales and create customer bills.</p></div>
+<div class="feature-card"><h3>Supplier Management</h3><p>Manage supplier details and records.</p></div>
+<div class="feature-card"><h3>Customer Records</h3><p>Maintain customer information.</p></div>
+<div class="feature-card"><h3>Prescription Records</h3><p>Manage prescription records.</p></div>
+<div class="feature-card"><h3>Admin Dashboard</h3><p>View sales and inventory information.</p></div>
+<div class="feature-card"><h3>Low-Stock Alerts</h3><p>Get information about low-stock medicines.</p></div>
+</div>
+</section>
+
+<footer>© 2026 PharmaFlow — Pharmacy Management System</footer>
+
+</body>
+</html>
