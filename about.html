@@ -2,661 +2,101 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PharmaFlow | About, Features & Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PharmaFlow | About</title>
 <style>
-:root{
-  --bg:#f6fbf9;
-  --text:#0f2a2a;
-  --heading:#022c2e;
-  --accent:#047857;
-  --accent-hover:#065f46;
-  --card:#ffffff;
-  --border:#e3ece8;
-  --muted:#5b6b73;
-  --alt:#edf7f2;
-  --input-bg:#ffffff;
-}
-[data-theme="dark"]{
-  --bg:#0b1a1a;
-  --text:#e6f2ef;
-  --heading:#e6f2ef;
-  --accent:#34d399;
-  --accent-hover:#10b981;
-  --card:#12292a;
-  --border:#1f3b3b;
-  --muted:#9db3b0;
-  --alt:#0f2222;
-  --input-bg:#0d2021;
-}
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0b1a1a;
-    --text:#e6f2ef;
-    --heading:#e6f2ef;
-    --accent:#34d399;
-    --accent-hover:#10b981;
-    --card:#12292a;
-    --border:#1f3b3b;
-    --muted:#9db3b0;
-    --alt:#0f2222;
-    --input-bg:#0d2021;
-  }
-}
-
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-
-/* Header */
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 36px;background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20}
-.logo{font-size:22px;font-weight:bold;color:var(--heading);text-decoration:none}
-.logo span{background:#047857;color:#fff;padding:6px 13px;border-radius:50%;margin-right:4px}
-.nav-wrap{display:flex;align-items:center;gap:12px}
-nav{display:flex;align-items:center;gap:6px}
-nav a{text-decoration:none;color:var(--muted);padding:8px 10px;border-radius:8px;transition:color .2s}
-nav a:hover,nav a.active{color:var(--accent);font-weight:bold}
-.theme-btn,.menu-btn{background:var(--alt);color:var(--heading);border:1px solid var(--border);padding:8px 12px;border-radius:10px;cursor:pointer;font-size:15px}
-.menu-btn{display:none}
-
-/* Hero */
-.hero{background:#022c2e;color:#fff;padding:75px 36px}
-.hero small{color:#fde047;letter-spacing:1px;font-weight:bold}
-.hero h1{font-size:45px;margin:14px 0}
-.hero p{font-size:18px;max-width:750px;color:#d1fae5}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
-.btn{display:inline-block;padding:12px 24px;border-radius:25px;text-decoration:none;font-weight:bold;font-size:15px;transition:background .2s,transform .2s}
-.btn-primary{background:#047857;color:#fff}
-.btn-primary:hover{background:#065f46;transform:translateY(-2px)}
-.btn-outline{border:1px solid #6ee7b7;color:#fff}
-.btn-outline:hover{background:rgba(110,231,183,.14);transform:translateY(-2px)}
-
-/* Shared sections */
+body{font-family:Arial,sans-serif;background:#f6fbf9;color:#0f2a2a;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 36px;background:#fff;position:sticky;top:0;z-index:5}
+.logo{font-size:22px;font-weight:bold;color:#022c2e;text-decoration:none}
+.logo span{background:#047857;color:#fff;padding:8px 14px;border-radius:50%}
+nav a{text-decoration:none;color:#5b6b73;padding:10px}
+nav a:hover{color:#047857}
+nav a.active{color:#047857;font-weight:bold}
+.hero{background:#022c2e;color:#fff;padding:70px 36px}
+.hero small{color:yellow}
+.hero h1{font-size:45px;margin:15px 0}
+.hero p{font-size:18px;max-width:750px}
 .section-heading{text-align:center;margin-bottom:40px}
-.section-heading h2{font-size:34px;color:var(--heading);margin-bottom:8px}
-.section-heading p{color:var(--muted)}
-.block{padding:70px 36px}
-.alt{background:var(--alt)}
-
-/* About */
-.about{padding:70px 36px;background:var(--card)}
-.about-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.about-text h3{color:var(--heading);margin-bottom:10px;font-size:24px}
-.about-text p{color:var(--muted);margin-bottom:12px}
-.tech-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.badge{background:var(--alt);color:var(--accent);border:1px solid var(--border);padding:6px 14px;border-radius:20px;font-size:13px;font-weight:bold}
-.about-cards{grid-template-columns:1fr!important;gap:16px!important}
-.about-cards .feature-card{background:var(--bg)}
-
-/* Stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;padding:50px 36px;background:#022c2e;color:#fff}
-.stats h3{font-size:38px;color:#6ee7b7}
-
-/* Cards & Grids */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.steps .feature-card h3 span{display:inline-block;background:#047857;color:#fff;width:30px;height:30px;line-height:30px;text-align:center;border-radius:50%;margin-right:8px;font-size:15px}
+.section-heading h2{font-size:35px;color:#020e2e}
+.section-heading p{color:#5b6b73}
 .features{padding:70px 36px}
+.features.alt{background:#edf7f2}
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.two-col{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.feature-card{background:var(--card);padding:25px;border:1px solid var(--border);border-radius:20px;transition:transform .25s,box-shadow .25s}
-.feature-card:hover{transform:translateY(-6px);box-shadow:0 10px 24px rgba(4,120,87,.18)}
-.feature-card h3{color:var(--accent);margin-bottom:10px}
-.feature-card p{color:var(--muted)}
-.role-list{list-style:none;margin-top:12px}
-.role-list li{color:var(--muted);padding:6px 0;border-bottom:1px dashed var(--border)}
-.role-list li:last-child{border-bottom:none}
-
-/* Feature Search & Filters */
-.feature-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px}
-.search-box{flex:1;min-width:220px;max-width:340px;padding:11px 16px;border:1px solid var(--border);border-radius:25px;background:var(--input-bg);color:var(--text);font-size:15px}
-.filter-bar{display:flex;flex-wrap:wrap;gap:8px}
-.filter-btn{padding:8px 16px;border-radius:20px;border:1px solid var(--border);background:var(--card);color:var(--muted);cursor:pointer;font-size:14px;transition:all .2s}
-.filter-btn.active,.filter-btn:hover{background:#047857;color:#fff;border-color:#047857}
-#noFeatureMsg{display:none;text-align:center;color:var(--muted);margin-top:20px}
-
-/* Comparison Table */
-.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--border);border-radius:20px}
-.compare-table{width:100%;border-collapse:collapse;min-width:540px}
-.compare-table th,.compare-table td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--border)}
-.compare-table th{background:#022c2e;color:#fff}
-.compare-table tr:last-child td{border-bottom:none}
-.compare-table td:last-child{color:var(--accent);font-weight:bold}
-
-/* Testimonials */
-.quote{font-style:italic;margin-bottom:14px}
-.author{font-size:14px;font-weight:bold;color:var(--heading)}
-
-/* FAQ */
-details{background:var(--card);padding:18px;border-radius:15px;margin:0 auto 12px;max-width:750px;border:1px solid var(--border)}
-summary{cursor:pointer;font-weight:bold;color:var(--heading)}
-details p{color:var(--muted);margin-top:10px}
-
-/* Contact */
-.contact-section{padding:70px 36px;background:var(--alt)}
+.feature-card{background:#fff;padding:25px;border:1px solid #e3ece8;border-radius:20px}
+.feature-card h3{color:#047857;margin-bottom:10px}
+.feature-card p{color:#5b6b73}
+.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e3ece8}
+.ok{color:#047857;font-weight:bold}
+.low{color:#b45309;font-weight:bold}
+.out,.bad{color:#b91c1c;font-weight:bold}
+label{display:block;margin:15px 0 6px;font-weight:bold}
+select,input[type="file"]{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;background:#fff}
+.btn{display:inline-block;margin-top:25px;padding:12px 26px;background:#047857;color:#fff;text-decoration:none;border-radius:25px;border:2px solid #047857;cursor:pointer;font-size:16px}
+.about{padding:70px 36px;background:#fff}
+.about-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about-text h3{color:#022c2e;margin-bottom:10px}
+.about-text p{color:#5b6b73;margin-bottom:12px}
+.about-cards{display:grid;grid-template-columns:1fr;gap:16px}
+.about-cards .feature-card{background:#f6fbf9}
+.contact-section{padding:70px 36px;background:#edf7f2}
 .contact-container{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contact-info h2,.contact-form h2{color:var(--heading);margin-bottom:15px}
-.info-card{display:flex;justify-content:space-between;align-items:center;gap:15px;background:var(--card);border:1px solid var(--border);padding:20px;border-radius:15px;margin-bottom:15px}
-.info-card h3{color:var(--heading);margin-bottom:4px}
-.info-card a,.info-card p{color:var(--muted)}
-.contact-form{background:var(--card);border:1px solid var(--border);padding:30px;border-radius:20px}
+.contact-info h2,.contact-form h2{color:#022c2e;margin-bottom:15px}
+.info-card{display:flex;gap:15px;background:#fff;padding:20px;border-radius:15px;margin-bottom:15px}
+.info-card a{color:#5b6b73}
+.contact-form{background:#fff;padding:30px;border-radius:20px}
 .form-group{margin-bottom:18px}
-.form-group label{display:block;margin-bottom:8px;font-weight:bold;color:var(--heading)}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid var(--border);border-radius:10px;font-size:15px;background:var(--input-bg);color:var(--text)}
-.check-btn{margin-top:8px;padding:6px 14px;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:15px;cursor:pointer;transition:background .2s}
-.check-btn:hover{background:var(--alt)}
-.char-count{font-size:13px;color:var(--muted);text-align:right;margin-top:4px}
+.form-group label{display:block;margin:0 0 8px;font-weight:bold}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;font-family:inherit}
+.check-btn{margin-top:8px;padding:6px 14px;border:1px solid #047857;background:#fff;color:#047857;border-radius:15px;cursor:pointer}
 .msg{font-size:14px;margin-top:6px}
-.ok{color:var(--accent)}.bad{color:#e11d48}
-.submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;font-weight:bold;cursor:pointer;transition:background .2s}
-.submit-btn:hover{background:#065f46}
-
-/* Footer */
-footer{background:#022c2e;color:#d1fae5;padding:48px 36px 24px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;margin-bottom:28px}
-footer h3{color:#fff;margin-bottom:12px}
-footer a{display:block;color:#a7f3d0;text-decoration:none;margin-bottom:6px;font-size:14px}
-footer a:hover{text-decoration:underline}
-.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:18px;text-align:center;font-size:14px;color:#9ca3af}
-
-/* Scroll reveal & top button */
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
-.reveal.show{opacity:1;transform:none}
-#topBtn{position:fixed;bottom:24px;right:24px;width:44px;height:44px;border:none;border-radius:50%;background:#047857;color:#fff;font-size:20px;cursor:pointer;display:none;z-index:10;box-shadow:0 4px 12px rgba(0,0,0,.2)}
-
+.submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;cursor:pointer}
+footer{text-align:center;padding:30px;color:#5b6b73}
 @media(max-width:800px){
-  header{padding:16px 20px;flex-wrap:wrap}
-  .menu-btn{display:inline-block}
-  nav{display:none;width:100%;flex-direction:column;align-items:flex-start;padding-top:12px}
-  nav.open{display:flex}
-  .hero h1{font-size:32px}
-  .feature-grid,.about-container,.contact-container,.two-col,.footer-grid{grid-template-columns:1fr}
-  .stats,.steps{grid-template-columns:1fr 1fr}
-  .about,.features,.contact-section,.hero,.block,footer{padding-left:20px;padding-right:20px}
+header{flex-direction:column;gap:8px;padding:16px}
+.hero h1{font-size:32px}
+.feature-grid,.two-grid,.about-container,.contact-container{grid-template-columns:1fr}
+.about,.features,.contact-section,.hero{padding-left:20px;padding-right:20px}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <a href="#" class="logo"><span>+</span> PharmaFlow</a>
-  <div class="nav-wrap">
-    <button class="theme-btn" id="themeBtn" type="button" onclick="toggleTheme()" title="Toggle theme">🌙</button>
-    <button class="menu-btn" id="menuBtn" type="button" onclick="toggleMenu()" aria-label="Menu">☰</button>
-  </div>
-  <nav id="mainNav">
-    <a href="#">Home</a>
-    <a href="#about">About</a>
-    <a href="#how">How It Works</a>
-    <a href="#features">Features</a>
-    <a href="#compare">Compare</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<a href="home.html" class="logo"><span>+</span> PharmaFlow</a>
+<nav>
+<a href="home.html">Home</a>
+<a href="about.html" class="active">About</a>
+<a href="features.html">Features</a>
+<a href="contact.html">Contact</a>
+</nav>
 </header>
 
 <section class="hero">
-  <small>PHARMAFLOW</small>
-  <h1>Smart solutions for modern pharmacies</h1>
-  <p>Manage medicines, track inventory, process sales, organize supplier records and simplify everyday pharmacy operations with PharmaFlow.</p>
-  <div class="hero-actions">
-    <a href="#features" class="btn btn-primary">Explore Features</a>
-    <a href="#contact" class="btn btn-outline">Contact Our Team</a>
-  </div>
+<small>ABOUT US</small>
+<h1>About PharmaFlow</h1>
+<p>A simple way to run a pharmacy, all in one place.</p>
 </section>
 
-<!-- About -->
 <section class="about" id="about">
-  <div class="section-heading">
-    <h2>About PharmaFlow</h2>
-    <p>A simple way to run a pharmacy, all in one place.</p>
-  </div>
-  <div class="about-container">
-    <div class="about-text">
-      <h3>Who we are</h3>
-      <p>PharmaFlow is a pharmacy management system built to replace paper records and scattered spreadsheets. It keeps medicines, stock, sales, suppliers and customers in one system.</p>
-      <p>Our goal is to save pharmacists time, reduce mistakes and make sure no medicine expires unnoticed.</p>
-      <div class="tech-badges">
-        <span class="badge">Clean UI</span>
-        <span class="badge">Role-Based Access</span>
-        <span class="badge">Fast Billing</span>
-        <span class="badge">Expiry Alerts</span>
-      </div>
-    </div>
-    <div class="feature-grid about-cards">
-      <div class="feature-card"><h3>Our Mission</h3><p>Give every pharmacy a simple and reliable management tool.</p></div>
-      <div class="feature-card"><h3>Our Vision</h3><p>A pharmacy with organized stock and no waiting for bills.</p></div>
-      <div class="feature-card"><h3>Our Team</h3><p>Three CSE students building practical software for real-world healthcare retail.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- Stats -->
-<div class="stats">
-  <div><h3>12+</h3><p>Core features</p></div>
-  <div><h3>1</h3><p>Dashboard for everything</p></div>
-  <div><h3>24/7</h3><p>Stock visibility</p></div>
-  <div><h3>0</h3><p>Paper registers needed</p></div>
+<div class="about-container">
+<div class="about-text">
+<h3>Who we are</h3>
+<p>PharmaFlow is a pharmacy management system built to replace paper records and scattered spreadsheets. It keeps medicines, stock, sales, suppliers and customers in one system.</p>
+<p>Our goal is to save pharmacists time, reduce mistakes and make sure no medicine expires unnoticed.</p>
 </div>
-
-<!-- How it works -->
-<section class="block" id="how">
-  <div class="section-heading">
-    <h2>How It Works</h2>
-    <p>From stock to sale in four simple steps.</p>
-  </div>
-  <div class="steps">
-    <div class="feature-card"><h3><span>1</span>Add</h3><p>Enter medicines, batch numbers, prices and supplier details.</p></div>
-    <div class="feature-card"><h3><span>2</span>Track</h3><p>Stock levels and expiry dates are monitored for you.</p></div>
-    <div class="feature-card"><h3><span>3</span>Sell</h3><p>Record a sale, attach a prescription and print the bill.</p></div>
-    <div class="feature-card"><h3><span>4</span>Review</h3><p>Check the dashboard for sales, reports and low-stock alerts.</p></div>
-  </div>
+<div class="about-cards">
+<div class="feature-card"><h3>Our Mission</h3><p>Give every pharmacy a simple and reliable management tool.</p></div>
+<div class="feature-card"><h3>Our Vision</h3><p>A pharmacy with organized stock and no waiting for bills.</p></div>
+<div class="feature-card"><h3>Our Team</h3><p>Three CSE students building practical software.</p></div>
+</div>
+</div>
 </section>
 
-<!-- User Roles -->
-<section class="block alt" id="roles">
-  <div class="section-heading">
-    <h2>Built for Every Role</h2>
-    <p>Separate views so owners and counter staff can focus on their tasks.</p>
-  </div>
-  <div class="two-col">
-    <div class="feature-card">
-      <h3>Admin & Pharmacy Owner</h3>
-      <p>Full control over inventory, pricing, suppliers and analytics.</p>
-      <ul class="role-list">
-        <li>✓ Manage staff accounts and permissions</li>
-        <li>✓ View daily, weekly and monthly revenue reports</li>
-        <li>✓ Review expiring stock and supplier purchase history</li>
-        <li>✓ Add or update medicine catalogs and prices</li>
-      </ul>
-    </div>
-    <div class="feature-card">
-      <h3>Pharmacist & Billing Staff</h3>
-      <p>Fast counter workflow designed for busy hours.</p>
-      <ul class="role-list">
-        <li>✓ Search medicines instantly by name or batch</li>
-        <li>✓ Generate accurate customer invoices in seconds</li>
-        <li>✓ Attach and store customer prescription records</li>
-        <li>✓ Check real-time stock availability before billing</li>
-      </ul>
-    </div>
-  </div>
-</section>
+<footer>© 2026 PharmaFlow — Pharmacy Management System</footer>
 
-<!-- Features -->
-<section class="features" id="features">
-  <div class="section-heading">
-    <h2>Our Features</h2>
-    <p>Everything you need to keep your pharmacy organized, efficient and easy to manage.</p>
-  </div>
-
-  <div class="feature-controls">
-    <input type="text" id="featureSearch" class="search-box" placeholder="Search features (e.g. billing, expiry)..." oninput="filterFeatures()">
-    <div class="filter-bar">
-      <button type="button" class="filter-btn active" onclick="setCategory('all', this)">All</button>
-      <button type="button" class="filter-btn" onclick="setCategory('inventory', this)">Inventory</button>
-      <button type="button" class="filter-btn" onclick="setCategory('sales', this)">Sales & Billing</button>
-      <button type="button" class="filter-btn" onclick="setCategory('admin', this)">Admin & Security</button>
-    </div>
-  </div>
-
-  <div class="feature-grid" id="featureGrid">
-    <div class="feature-card" data-cat="inventory"><h3>Medicine Management</h3><p>Add, update and search medicines with their details.</p></div>
-    <div class="feature-card" data-cat="inventory"><h3>Inventory Management</h3><p>Monitor available medicine stock.</p></div>
-    <div class="feature-card" data-cat="inventory"><h3>Expiry Tracking</h3><p>Track medicine expiry dates.</p></div>
-    <div class="feature-card" data-cat="sales"><h3>Sales and Billing</h3><p>Record sales and create customer bills.</p></div>
-    <div class="feature-card" data-cat="inventory"><h3>Supplier Management</h3><p>Manage supplier details and records.</p></div>
-    <div class="feature-card" data-cat="sales"><h3>Customer Records</h3><p>Maintain customer information.</p></div>
-    <div class="feature-card" data-cat="sales"><h3>Prescription Records</h3><p>Manage prescription records.</p></div>
-    <div class="feature-card" data-cat="admin"><h3>Admin Dashboard</h3><p>View sales and inventory information.</p></div>
-    <div class="feature-card" data-cat="inventory"><h3>Low-Stock Alerts</h3><p>Get information about low-stock medicines.</p></div>
-    <div class="feature-card" data-cat="admin"><h3>Reports and Analytics</h3><p>Daily, weekly and monthly sales reports to understand your business.</p></div>
-    <div class="feature-card" data-cat="sales"><h3>Quick Search</h3><p>Find any medicine by name, brand, category or batch number.</p></div>
-    <div class="feature-card" data-cat="admin"><h3>Secure Login</h3><p>Separate access for admin and staff, so records stay protected.</p></div>
-  </div>
-  <p id="noFeatureMsg">No matching features found. Try another keyword.</p>
-</section>
-
-<!-- Why PharmaFlow -->
-<section class="block alt" id="why">
-  <div class="section-heading">
-    <h2>Why Choose PharmaFlow</h2>
-    <p>Built around what pharmacies need every day.</p>
-  </div>
-  <div class="feature-grid">
-    <div class="feature-card"><h3>Easy to Use</h3><p>A clean layout that new staff can learn in minutes.</p></div>
-    <div class="feature-card"><h3>Safer Medicines</h3><p>Expiry tracking helps you remove old stock on time.</p></div>
-    <div class="feature-card"><h3>Less Waste</h3><p>Low-stock and expiry alerts help you order only what you need.</p></div>
-    <div class="feature-card"><h3>Faster Billing</h3><p>Customers get their bills quickly, and every sale is recorded.</p></div>
-    <div class="feature-card"><h3>All in One Place</h3><p>Suppliers, customers and prescriptions live in one system.</p></div>
-    <div class="feature-card"><h3>Works on Any Device</h3><p>The layout adjusts to phones, tablets and computers.</p></div>
-  </div>
-</section>
-
-<!-- Comparison Table -->
-<section class="block" id="compare">
-  <div class="section-heading">
-    <h2>Paper Registers vs. PharmaFlow</h2>
-    <p>See how switching to a digital system saves hours every week.</p>
-  </div>
-  <div class="table-wrap">
-    <table class="compare-table">
-      <thead>
-        <tr>
-          <th>Task</th>
-          <th>Manual Paper Records</th>
-          <th>With PharmaFlow</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Finding Medicine Stock</td>
-          <td>Flipping through multiple notebooks</td>
-          <td>Instant search in under 2 seconds</td>
-        </tr>
-        <tr>
-          <td>Expiry Date Checks</td>
-          <td>Manual shelf checks once a month</td>
-          <td>Automatic alerts before expiry</td>
-        </tr>
-        <tr>
-          <td>Customer Billing</td>
-          <td>Handwritten bills and manual totals</td>
-          <td>Auto-calculated bills & saved history</td>
-        </tr>
-        <tr>
-          <td>Monthly Sales Summary</td>
-          <td>Hours of calculator work</td>
-          <td>One-click dashboard analytics</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- Testimonials -->
-<section class="block alt" id="testimonials">
-  <div class="section-heading">
-    <h2>What Pharmacies Say</h2>
-    <p>Feedback from early testers and local medical store owners.</p>
-  </div>
-  <div class="feature-grid">
-    <div class="feature-card">
-      <p class="quote">"Expiry tracking alone saved us from throwing away stock worth thousands."</p>
-      <p class="author">— GreenCare Pharmacy</p>
-    </div>
-    <div class="feature-card">
-      <p class="quote">"Our new counter staff learned the billing screen on their very first day."</p>
-      <p class="author">— City Medicos</p>
-    </div>
-    <div class="feature-card">
-      <p class="quote">"Having supplier details, bills and prescriptions together makes audits effortless."</p>
-      <p class="author">— Apollo Care Store</p>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="block" id="faq">
-  <div class="section-heading">
-    <h2>Frequently Asked Questions</h2>
-    <p>Quick answers to common questions.</p>
-  </div>
-  <details>
-    <summary>Who can use PharmaFlow?</summary>
-    <p>Any small or medium pharmacy that wants to manage stock, sales and records digitally.</p>
-  </details>
-  <details>
-    <summary>Does it warn me about expiring medicines?</summary>
-    <p>Yes. Expiry tracking and low-stock alerts help you act before it becomes a problem.</p>
-  </details>
-  <details>
-    <summary>Can staff and admin have different access?</summary>
-    <p>Yes. Admins see the full dashboard and reports, while staff handle sales and customer records.</p>
-  </details>
-  <details>
-    <summary>Does it work on mobile and tablets?</summary>
-    <p>Yes. The interface adapts cleanly to desktops, tablets and smartphones.</p>
-  </details>
-  <details>
-    <summary>How do I contact the team?</summary>
-    <p>Use the contact form below or call us during working hours.</p>
-  </details>
-</section>
-
-<!-- Contact -->
-<section class="contact-section" id="contact">
-  <div class="section-heading">
-    <h2>Contact Us</h2>
-    <p>Have a question? Contact our PharmaFlow team.</p>
-  </div>
-  <div class="contact-container">
-    <div class="contact-info">
-      <h2>Get in touch</h2>
-      <p>We welcome your questions, feedback and suggestions. Send us a message using the form.</p><br>
-      <div class="info-card">
-        <div>
-          <h3>Email Address</h3>
-          <a href="mailto:your-pharmaflow@gmail.com">your-pharmaflow@gmail.com</a>
-        </div>
-        <button type="button" class="check-btn" onclick="copyText('your-pharmaflow@gmail.com', this)">Copy</button>
-      </div>
-      <div class="info-card">
-        <div>
-          <h3>Phone Number</h3>
-          <a href="tel:+919966565656">+91 99665 65656</a>
-        </div>
-        <button type="button" class="check-btn" onclick="copyText('+919966565656', this)">Copy</button>
-      </div>
-      <div class="info-card">
-        <div>
-          <h3>Working Hours</h3>
-          <p>Monday – Saturday</p>
-          <p>9:00 AM – 6:00 PM</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="contact-form">
-      <h2>Send a Message</h2>
-      <p>Fill out the form below.</p><br>
-      <form id="contactForm">
-        <div class="form-group">
-          <label for="name">Full Name</label>
-          <input type="text" id="name" placeholder="Enter your name" required>
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" placeholder="Enter your email" required>
-          <button type="button" class="check-btn" onclick="validationEmail()">Check</button>
-          <p class="msg" id="emailResult"></p>
-        </div>
-        <div class="form-group">
-          <label for="mobile">Mobile Number</label>
-          <input type="text" id="mobile" placeholder="Enter your mobile number" required>
-          <button type="button" class="check-btn" onclick="validationMobile()">Check</button>
-          <p class="msg" id="mobileResult"></p>
-        </div>
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <select id="subject" required>
-            <option value="">Choose a subject</option>
-            <option>General Inquiry</option>
-            <option>Features</option>
-            <option>Technical Support</option>
-            <option>Feedback</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="message">Your Message</label>
-          <textarea id="message" rows="4" maxlength="300" placeholder="Write your message" oninput="updateCharCount()" required></textarea>
-          <p class="char-count" id="charCount">0 / 300</p>
-        </div>
-        <button type="submit" class="submit-btn">Send Message</button>
-      </form>
-      <p class="msg ok" id="formResult"></p>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-grid">
-    <div>
-      <h3>PharmaFlow</h3>
-      <p>Smart, simple pharmacy management for inventory, expiry alerts, billing and reports.</p>
-    </div>
-    <div>
-      <h3>Quick Links</h3>
-      <a href="#about">About Us</a>
-      <a href="#how">How It Works</a>
-      <a href="#features">Features</a>
-      <a href="#compare">Comparison</a>
-    </div>
-    <div>
-      <h3>Support</h3>
-      <a href="#roles">User Roles</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact Us</a>
-    </div>
-  </div>
-  <div class="footer-bottom">© 2026 PharmaFlow — Pharmacy Management System</div>
-</footer>
-
-<button id="topBtn" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-<script>
-// Theme toggle with saved preference
-(function initTheme() {
-  var saved = localStorage.getItem("pharmaflow-theme");
-  if (saved) {
-    document.documentElement.setAttribute("data-theme", saved);
-  }
-  updateThemeIcon();
-})();
-
-function updateThemeIcon() {
-  var current = document.documentElement.getAttribute("data-theme");
-  var isDark = current === "dark" || (!current && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  document.getElementById("themeBtn").textContent = isDark ? "☀️" : "🌙";
-}
-
-function toggleTheme() {
-  var current = document.documentElement.getAttribute("data-theme");
-  var isDark = current === "dark" || (!current && window.matchMedia("(prefers-color-scheme: dark)").matches);
-  var next = isDark ? "light" : "dark";
-  document.documentElement.setAttribute("data-theme", next);
-  localStorage.setItem("pharmaflow-theme", next);
-  updateThemeIcon();
-}
-
-// Mobile nav toggle
-function toggleMenu() {
-  document.getElementById("mainNav").classList.toggle("open");
-}
-
-// Feature filter & search
-var activeCategory = "all";
-function setCategory(cat, btn) {
-  activeCategory = cat;
-  document.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
-  btn.classList.add("active");
-  filterFeatures();
-}
-
-function filterFeatures() {
-  var q = document.getElementById("featureSearch").value.toLowerCase().trim();
-  var cards = document.querySelectorAll("#featureGrid .feature-card");
-  var shown = 0;
-  cards.forEach(function (card) {
-    var cat = card.getAttribute("data-cat");
-    var text = card.textContent.toLowerCase();
-    var matchCat = activeCategory === "all" || cat === activeCategory;
-    var matchText = text.indexOf(q) !== -1;
-    var visible = matchCat && matchText;
-    card.style.display = visible ? "" : "none";
-    if (visible) shown++;
-  });
-  document.getElementById("noFeatureMsg").style.display = shown === 0 ? "block" : "none";
-}
-
-// Copy helper
-function copyText(val, btn) {
-  if (navigator.clipboard) {
-    navigator.clipboard.writeText(val);
-    var orig = btn.textContent;
-    btn.textContent = "Copied!";
-    setTimeout(function () { btn.textContent = orig; }, 1500);
-  }
-}
-
-// Message character counter
-function updateCharCount() {
-  var len = document.getElementById("message").value.length;
-  document.getElementById("charCount").textContent = len + " / 300";
-}
-
-// Form validation
-function show(id, text, good) {
-  var el = document.getElementById(id);
-  el.textContent = text;
-  el.className = "msg " + (good ? "ok" : "bad");
-}
-
-function validationMobile() {
-  var v = document.getElementById("mobile").value.trim();
-  if (v === "") { show("mobileResult", "Please enter the mobile number", false); return false; }
-  if (/^[6-9][0-9]{9}$/.test(v)) { show("mobileResult", "Valid mobile number", true); return true; }
-  show("mobileResult", "Invalid mobile number", false);
-  return false;
-}
-
-function validationEmail() {
-  var v = document.getElementById("email").value.trim();
-  if (v === "") { show("emailResult", "Please enter the email ID", false); return false; }
-  if (/^[a-zA-Z0-9._]+@(gmail|yahoo)\.(com|in)$/.test(v)) { show("emailResult", "Valid email ID", true); return true; }
-  show("emailResult", "Invalid email ID (use gmail or yahoo)", false);
-  return false;
-}
-
-document.getElementById("contactForm").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var okEmail = validationEmail();
-  var okMobile = validationMobile();
-  if (!okEmail || !okMobile) {
-    show("formResult", "Please fix the email or mobile number before sending.", false);
-    return;
-  }
-  show("formResult", "Thank you! Your message has been sent.", true);
-  this.reset();
-  updateCharCount();
-});
-
-// Back-to-top button and active nav link
-var ids = ["about", "how", "features", "compare", "faq", "contact"];
-window.addEventListener("scroll", function () {
-  document.getElementById("topBtn").style.display = window.scrollY > 400 ? "block" : "none";
-  var cur = "";
-  ids.forEach(function (id) {
-    var el = document.getElementById(id);
-    if (el && el.getBoundingClientRect().top <= 120) cur = id;
-  });
-  document.querySelectorAll("nav a").forEach(function (a) {
-    a.classList.toggle("active", a.getAttribute("href") === "#" + cur);
-  });
-});
-
-// Fade-in sections on scroll
-if ("IntersectionObserver" in window) {
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (x) {
-      if (x.isIntersecting) { x.target.classList.add("show"); io.unobserve(x.target); }
-    });
-  }, { threshold: 0.1 });
-  document.querySelectorAll("section:not(.hero)").forEach(function (s) {
-    s.classList.add("reveal");
-    io.observe(s);
-  });
-}
-</script>
 </body>
 </html>
