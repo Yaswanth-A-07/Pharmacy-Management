@@ -66,9 +66,9 @@ header{flex-direction:column;gap:8px;padding:16px}
 <body>
 
 <header>
-<a href="home.html" class="logo"><span>+</span> PharmaFlow</a>
+<a href="index.html" class="logo"><span>+</span> PharmaFlow</a>
 <nav>
-<a href="home.html">Home</a>
+<a href="index.html">Home</a>
 <a href="about.html">About</a>
 <a href="features.html">Features</a>
 <a href="contact.html" class="active">Contact</a>
@@ -145,23 +145,27 @@ function show(id, text, good) {
   el.textContent = text;
   el.className = "msg " + (good ? "ok" : "bad");
 }
+
 function validationMobile() {
   var v = document.getElementById("mobile").value;
   if (v === "") show("mobileResult", "Please enter the mobile number", false);
   else if (/^[6-9][0-9]{9}$/.test(v)) show("mobileResult", "Valid mobile number", true);
   else show("mobileResult", "Invalid mobile number", false);
 }
+
 function validationEmail() {
   var v = document.getElementById("email").value;
   if (v === "") show("emailResult", "Please enter the email ID", false);
   else if (/^[a-zA-Z0-9._]+@(gmail|yahoo)\.(com|in)$/.test(v)) show("emailResult", "Valid email ID", true);
   else show("emailResult", "Invalid email ID (use gmail or yahoo)", false);
 }
+
 document.getElementById("contactForm").addEventListener("submit", function (e) {
   e.preventDefault();
   document.getElementById("formResult").textContent = "Thank you! Your message has been sent.";
   this.reset();
 });
 </script>
+
 </body>
 </html>
