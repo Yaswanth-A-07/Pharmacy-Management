@@ -27,39 +27,55 @@ nav a.active{color:#047857;font-weight:bold}
 .feature-card{background:#fff;padding:25px;border:1px solid #e3ece8;border-radius:20px}
 .feature-card h3{color:#047857;margin-bottom:10px}
 .feature-card p{color:#5b6b73}
-.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:10px;border-bottom:1px solid #e3ece8}
-.ok{color:#047857;font-weight:bold}
-.low{color:#b45309;font-weight:bold}
-.out,.bad{color:#b91c1c;font-weight:bold}
-label{display:block;margin:15px 0 6px;font-weight:bold}
-select,input[type="file"]{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;background:#fff}
-.btn{display:inline-block;margin-top:25px;padding:12px 26px;background:#047857;color:#fff;text-decoration:none;border-radius:25px;border:2px solid #047857;cursor:pointer;font-size:16px}
 .about{padding:70px 36px;background:#fff}
 .about-container{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .about-text h3{color:#022c2e;margin-bottom:10px}
 .about-text p{color:#5b6b73;margin-bottom:12px}
 .about-cards{display:grid;grid-template-columns:1fr;gap:16px}
 .about-cards .feature-card{background:#f6fbf9}
-.contact-section{padding:70px 36px;background:#edf7f2}
-.contact-container{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.contact-info h2,.contact-form h2{color:#022c2e;margin-bottom:15px}
-.info-card{display:flex;gap:15px;background:#fff;padding:20px;border-radius:15px;margin-bottom:15px}
-.info-card a{color:#5b6b73}
-.contact-form{background:#fff;padding:30px;border-radius:20px}
-.form-group{margin-bottom:18px}
-.form-group label{display:block;margin:0 0 8px;font-weight:bold}
-.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px;border:1px solid #d9e5df;border-radius:10px;font-size:15px;font-family:inherit}
-.check-btn{margin-top:8px;padding:6px 14px;border:1px solid #047857;background:#fff;color:#047857;border-radius:15px;cursor:pointer}
-.msg{font-size:14px;margin-top:6px}
-.submit-btn{width:100%;padding:14px;background:#047857;color:#fff;border:none;border-radius:25px;font-size:16px;cursor:pointer}
+
+/* ===== NEW STYLES ===== */
+
+/* Stats */
+.stats{background:#047857;color:#fff;padding:50px 36px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.stats-grid h3{font-size:40px}
+.stats-grid p{opacity:0.9}
+
+/* Steps */
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step{background:#fff;padding:25px;border-radius:20px;border:1px solid #e3ece8;text-align:center}
+.step .num{width:45px;height:45px;line-height:45px;margin:0 auto 12px;background:#047857;color:#fff;border-radius:50%;font-weight:bold}
+.step h3{color:#022c2e;margin-bottom:8px}
+.step p{color:#5b6b73}
+
+/* FAQ */
+.faq{max-width:800px;margin:0 auto}
+details{background:#fff;border:1px solid #e3ece8;border-radius:12px;padding:15px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:bold;color:#022c2e}
+details p{margin-top:10px;color:#5b6b73}
+
+/* Call-to-action box */
+.cta-box{max-width:700px;margin:40px auto 0;padding:30px;background:#fff;border:1px solid #e3ece8;border-radius:20px;text-align:center}
+.cta-box h3{color:#022c2e;margin-bottom:6px}
+.cta-box p{color:#5b6b73;margin-bottom:20px}
+.cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cta-btn{padding:12px 28px;border-radius:25px;border:2px solid #047857;background:#047857;color:#fff;font-size:16px;cursor:pointer;transition:0.2s}
+.cta-btn:hover{background:#022c2e;border-color:#022c2e}
+.cta-btn.outline{background:#fff;color:#047857}
+.cta-btn.outline:hover{background:#047857;color:#fff}
+
+/* Back to top button */
+#topBtn{display:none;position:fixed;bottom:25px;right:25px;width:45px;height:45px;border:none;border-radius:50%;background:#047857;color:#fff;font-size:20px;cursor:pointer}
+
 footer{text-align:center;padding:30px;color:#5b6b73}
+
 @media(max-width:800px){
 header{flex-direction:column;gap:8px;padding:16px}
 .hero h1{font-size:32px}
-.feature-grid,.two-grid,.about-container,.contact-container{grid-template-columns:1fr}
-.about,.features,.contact-section,.hero{padding-left:20px;padding-right:20px}
+.feature-grid,.about-container{grid-template-columns:1fr}
+.stats-grid,.steps-grid{grid-template-columns:1fr 1fr}
+.about,.features,.stats,.hero{padding-left:20px;padding-right:20px}
 }
 </style>
 </head>
@@ -96,7 +112,110 @@ header{flex-direction:column;gap:8px;padding:16px}
 </div>
 </section>
 
+<!-- NEW: Stats -->
+<section class="stats">
+<div class="stats-grid">
+<div><h3 class="count" data-target="500">0</h3><p>Medicines tracked</p></div>
+<div><h3 class="count" data-target="120">0</h3><p>Bills per day</p></div>
+<div><h3 class="count" data-target="30">0</h3><p>Suppliers managed</p></div>
+<div><h3 class="count" data-target="99">0</h3><p>% stock accuracy</p></div>
+</div>
+</section>
+
+<!-- NEW: Why choose us -->
+<section class="features">
+<div class="section-heading">
+<h2>Why PharmaFlow</h2>
+<p>Everything you need to keep your pharmacy organized and easy to manage</p>
+</div>
+<div class="feature-grid">
+<div class="feature-card"><h3>Medicine Management</h3><p>Add, update and search medicines with their details.</p></div>
+<div class="feature-card"><h3>Inventory Management</h3><p>Monitor available medicine stock.</p></div>
+<div class="feature-card"><h3>Expiry Tracking</h3><p>Track medicine expiry dates before they go to waste.</p></div>
+<div class="feature-card"><h3>Sales and Billing</h3><p>Record sales and create customer bills.</p></div>
+<div class="feature-card"><h3>Supplier Management</h3><p>Manage supplier details and records.</p></div>
+<div class="feature-card"><h3>Customer Records</h3><p>Maintain customer information.</p></div>
+<div class="feature-card"><h3>Prescription Records</h3><p>Manage prescription records.</p></div>
+<div class="feature-card"><h3>Admin Dashboard</h3><p>View sales and inventory information.</p></div>
+<div class="feature-card"><h3>Low-Stock Alerts</h3><p>Get information about low-stock medicines.</p></div>
+</div>
+</section>
+
+<!-- NEW: How it works -->
+<section class="features alt">
+<div class="section-heading">
+<h2>How It Works</h2>
+<p>Four easy steps</p>
+</div>
+<div class="steps-grid">
+<div class="step"><div class="num">1</div><h3>Add Medicines</h3><p>Enter name, price, quantity and expiry date.</p></div>
+<div class="step"><div class="num">2</div><h3>Check Availability</h3><p>See which medicines are in stock, low or out of stock.</p></div>
+<div class="step"><div class="num">3</div><h3>Make Bills</h3><p>Select medicines and generate the bill.</p></div>
+<div class="step"><div class="num">4</div><h3>Submit Reports</h3><p>Upload daily sales, stock, expiry or purchase reports.</p></div>
+</div>
+<div class="cta-box">
+<h3>Ready to try it?</h3>
+<p>Open the tools on the home page.</p>
+<div class="cta-buttons">
+<button type="button" class="cta-btn" onclick="location.href='home.html#availability'">Check availability</button>
+<button type="button" class="cta-btn outline" onclick="location.href='home.html#reports'">Submit a report</button>
+</div>
+</div>
+</section>
+
+<!-- NEW: FAQ (no JavaScript needed) -->
+<section class="features">
+<div class="section-heading">
+<h2>Frequently Asked Questions</h2>
+</div>
+<div class="faq">
+<details>
+<summary>Who can use PharmaFlow?</summary>
+<p>Any small or medium pharmacy that wants to manage stock and billing digitally.</p>
+</details>
+<details>
+<summary>Does it warn about expired medicines?</summary>
+<p>Yes. Medicines close to their expiry date are shown so you can act early.</p>
+</details>
+<details>
+<summary>Can it store prescription records?</summary>
+<p>Yes. You can manage prescription records along with customer details.</p>
+</details>
+<details>
+<summary>What reports can I submit?</summary>
+<p>Daily sales, stock, expiry and purchase reports. Upload them as PDF, Word, Excel or CSV files.</p>
+</details>
+<details>
+<summary>Do I need to install anything?</summary>
+<p>No. It runs in your web browser.</p>
+</details>
+</div>
+</section>
+
 <footer>© 2026 PharmaFlow — Pharmacy Management System</footer>
+
+<button id="topBtn" onclick="window.scrollTo(0,0)">↑</button>
+
+<script>
+// 1. Count-up numbers in the stats section
+var counters = document.querySelectorAll(".count");
+counters.forEach(function(c){
+  var target = Number(c.getAttribute("data-target"));
+  var n = 0;
+  var timer = setInterval(function(){
+    n = n + Math.ceil(target / 50);
+    if(n >= target){ n = target; clearInterval(timer); }
+    c.textContent = n;
+  }, 30);
+});
+
+// 2. Show the back-to-top button after scrolling down
+var topBtn = document.getElementById("topBtn");
+window.onscroll = function(){
+  if(window.scrollY > 300){ topBtn.style.display = "block"; }
+  else { topBtn.style.display = "none"; }
+};
+</script>
 
 </body>
 </html>
